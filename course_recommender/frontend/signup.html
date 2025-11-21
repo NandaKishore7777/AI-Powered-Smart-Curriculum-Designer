@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Course Recommender</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container auth-container">
+        <header>
+            <h1>Student Sign Up</h1>
+            <p>Register to get your personalized course recommendation.</p>
+        </header>
+
+        <div class="card auth-card">
+            <form id="signupForm">
+                <div class="form-group">
+                    <label for="newStudentId">Student ID</label>
+                    <input type="number" id="newStudentId" required>
+                </div>
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" placeholder="e.g. John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label for="newPassword">Password</label>
+                    <input type="password" id="newPassword" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="age">Age</label>
+                        <input type="number" id="age" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="year">Year</label>
+                        <input type="number" id="year" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="branch">Branch</label>
+                        <input type="text" id="branch" placeholder="e.g. CSE" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cgpa">CGPA</label>
+                        <input type="number" step="0.1" id="cgpa" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="skills">Skills (comma separated)</label>
+                    <input type="text" id="skills" placeholder="e.g. Python, HTML" required>
+                </div>
+                <div class="form-group">
+                    <label for="interest">Interest Area</label>
+                    <input type="text" id="interest" placeholder="e.g. Web Development" required>
+                </div>
+                <button type="submit" class="btn-primary full-width">Sign Up</button>
+            </form>
+            <div class="auth-footer">
+                <p>Already have an ID? <a href="index.html">Login here</a></p>
+                <p style="margin-top: 0.5rem;"><a href="home.html">Back to Home</a></p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

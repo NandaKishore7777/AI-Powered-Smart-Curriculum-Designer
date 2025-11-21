@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Recommender - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header class="landing-header">
+            <h1>🎓 AI Course Recommender</h1>
+            <p>Discover the perfect programming course tailored to your interests and skills.</p>
+            <div class="cta-buttons">
+                <a href="index.html" class="btn-primary">Login</a>
+                <a href="signup.html" class="btn-secondary">Sign Up</a>
+            </div>
+        </header>
+
+        <section class="data-section" style="margin-bottom: 4rem;">
+            <h2>Student Data & Recommendations</h2>
+            <p style="margin-bottom: 1rem; color: var(--text-muted);">Live data from our student community.</p>
+            <div class="table-container">
+                <table id="studentsTable">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Branch</th>
+                            <th>Year</th>
+                            <th>CGPA</th>
+                            <th>Skills</th>
+                            <th>Interest Area</th>
+                            <th>Recommended</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Rows will be populated here -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <h2>How It Works</h2>
+            <p>Our AI analyzes your interests and skills to recommend the best path for your career.</p>
+
+            <div class="recommendation-guide">
+                <h3>Course Recommendations Guide</h3>
+                <div class="guide-grid">
+                    <div class="guide-card">
+                        <div class="icon">🐍</div>
+                        <h4>Python</h4>
+                        <p>Recommended for:</p>
+                        <ul>
+                            <li>Web Development</li>
+                            <li>Data Science</li>
+                            <li>AI / Machine Learning</li>
+                        </ul>
+                    </div>
+                    <div class="guide-card">
+                        <div class="icon">☕</div>
+                        <h4>Java</h4>
+                        <p>Recommended for:</p>
+                        <ul>
+                            <li>Enterprise Applications</li>
+                            <li>Android Development</li>
+                            <li>Strong Java Skills</li>
+                        </ul>
+                    </div>
+                    <div class="guide-card">
+                        <div class="icon">⚙️</div>
+                        <h4>C Programming</h4>
+                        <p>Recommended for:</p>
+                        <ul>
+                            <li>Embedded Systems</li>
+                            <li>IoT (Internet of Things)</li>
+                            <li>System Programming</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

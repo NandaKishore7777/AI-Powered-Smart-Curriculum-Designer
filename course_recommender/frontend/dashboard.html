@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Course Recommender</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header class="dashboard-header">
+            <h1>Student Dashboard</h1>
+            <div class="header-actions">
+                <a href="analytics.html" class="btn-analytics">📊 Analytics</a>
+                <button id="logoutBtn" class="btn-secondary">Logout</button>
+            </div>
+        </header>
+
+        <div class="dashboard-content-simple">
+            <div class="card profile-card">
+                <h2>Student Profile</h2>
+                <div class="profile-details">
+                    <p><strong>ID:</strong> <span id="dispId"></span></p>
+                    <p><strong>Branch:</strong> <span id="dispBranch"></span></p>
+                    <p><strong>Year:</strong> <span id="dispYear"></span></p>
+                    <p><strong>CGPA:</strong> <span id="dispCgpa"></span></p>
+                    <p><strong>Skills:</strong> <span id="dispSkills"></span></p>
+                    <p><strong>Interest:</strong> <span id="dispInterest"></span></p>
+                </div>
+            </div>
+
+            <div class="card recommendation-card">
+                <h2>Your Recommendation</h2>
+                <div class="recommendation-box">
+                    <h3 id="recCourse">Loading...</h3>
+                    <p>Based on your interest in <span id="recReason">...</span></p>
+                </div>
+
+                <div id="enrollSection" class="enroll-section">
+                    <button id="enrollBtn" class="btn-primary btn-large">Enroll Now</button>
+                </div>
+                <div id="enrolledStatus" class="enrolled-status hidden">
+                    <span class="badge-success">✓ Enrolled Successfully</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

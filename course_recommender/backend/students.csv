@@ -1,0 +1,6 @@
+student_id,name,age,branch,year,cgpa,skills,interest_area
+101,Rahul Kumar,19,CSE,1,7.8,"Python,HTML","Web Development"
+102,Priya Sharma,20,CSE,2,8.2,"C,Java","AI/ML"
+103,Amit Patel,21,ECE,3,7.6,"Matlab,C","Embedded Systems"
+104,Sneha Reddy,22,IT,4,8.8,"Python,SQL","Data Science"
+105,Arjun Singh,19,EEE,1,7.2,"C","IoT"

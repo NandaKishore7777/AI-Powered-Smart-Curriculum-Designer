@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics - Course Recommender</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="container analytics-container">
+        <header class="dashboard-header">
+            <h1>📊 Student Analytics</h1>
+            <div class="header-actions">
+                <span id="timerDisplay" class="timer-badge">00:00:00</span>
+                <a href="dashboard.html" class="btn-analytics">← Dashboard</a>
+                <button id="logoutBtn" class="btn-secondary">Logout</button>
+            </div>
+        </header>
+
+        <div class="analytics-grid">
+            <!-- Code Problems Card -->
+            <div class="card analytics-card code-card">
+                <div class="card-header">
+                    <h2>💻 Code Problems</h2>
+                    <div class="stats-badge code-badge">
+                        <span id="codeSolved">0</span> / <span id="codeTotal">50</span>
+                    </div>
+                </div>
+                <div class="chart-wrapper">
+                    <canvas id="codeChart"></canvas>
+                </div>
+                <div class="progress-bar-container">
+                    <div class="progress-bar">
+                        <div id="codeProgress" class="progress-fill code-progress"></div>
+                    </div>
+                    <p class="progress-text"><span id="codePercent">0</span>% Complete</p>
+                </div>
+            </div>
+
+            <!-- MCQ Card -->
+            <div class="card analytics-card mcq-card">
+                <div class="card-header">
+                    <h2>📝 MCQ Assessment</h2>
+                    <div class="stats-badge mcq-badge">
+                        <span id="mcqSolved">0</span> / <span id="mcqTotal">100</span>
+                    </div>
+                </div>
+                <div class="chart-wrapper">
+                    <canvas id="mcqChart"></canvas>
+                </div>
+                <div class="progress-bar-container">
+                    <div class="progress-bar">
+                        <div id="mcqProgress" class="progress-fill mcq-progress"></div>
+                    </div>
+                    <p class="progress-text"><span id="mcqPercent">0</span>% Complete</p>
+                </div>
+            </div>
+
+            <!-- Hours Spent Card -->
+            <div class="card analytics-card hours-card">
+                <div class="card-header">
+                    <h2>⏱️ Time Spent</h2>
+                    <div class="stats-badge hours-badge">
+                        <span id="hoursDisplay">0.0</span> hrs
+                    </div>
+                </div>
+                <div class="chart-wrapper">
+                    <canvas id="hoursChart"></canvas>
+                </div>
+                <p class="chart-caption">Total learning time tracked</p>
+            </div>
+
+            <!-- Overall Progress Card -->
+            <div class="card analytics-card overall-card">
+                <div class="card-header">
+                    <h2>🎯 Overall Progress</h2>
+                </div>
+                <div class="chart-wrapper-large">
+                    <canvas id="overallChart"></canvas>
+                </div>
+                <div class="stats-summary">
+                    <div class="stat-item">
+                        <div class="stat-icon code-icon">💻</div>
+                        <div class="stat-info">
+                            <p class="stat-label">Code Solved</p>
+                            <p class="stat-value" id="overallCodeSolved">0</p>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon mcq-icon">📝</div>
+                        <div class="stat-info">
+                            <p class="stat-label">MCQs Solved</p>
+                            <p class="stat-value" id="overallMcqSolved">0</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
